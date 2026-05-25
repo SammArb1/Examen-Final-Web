@@ -1,0 +1,50 @@
+[
+  {
+    "ContainingType": "Practica_Final.Controllers.PreguntasController",
+    "Method": "PostPregunta",
+    "RelativePath": "api/Preguntas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nuevaPregunta",
+        "Type": "Practica_Final.Models.Preguntas",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Practica_Final.Controllers.PreguntasController",
+    "Method": "GetPreguntasByEstado",
+    "RelativePath": "api/Preguntas/{estado}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estado",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Practica_Final.Controllers.RespuestasController",
+    "Method": "PostRespuesta",
+    "RelativePath": "api/Respuestas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nuevaRespuesta",
+        "Type": "Practica_Final.Models.Respuestas",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
